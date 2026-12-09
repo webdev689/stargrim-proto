@@ -1,0 +1,14 @@
+# Rust and TypeScript
+target
+node_modules
+
+# Builds and generated outputs never enter git.
+dist/
+generated
+
+# Local
+*.log
+.DS_Store
+.env
+.env.*
+CLAUDE.local.md
