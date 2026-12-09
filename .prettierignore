@@ -1,0 +1,7 @@
+node_modules/
+target/
+crates/
+bible/
+package-lock.json
+Cargo.lock
+CLAUDE.local.md
